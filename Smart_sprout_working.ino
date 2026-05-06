@@ -1,5 +1,5 @@
 // Blynk authentication token (from the Blynk app)
-#define BLYNK_AUTH_TOKEN "qDrecvauqoJ5UhPhbHk_QlJvs4aeKppm" // Template Token
+#define BLYNK_AUTH_TOKEN "qDrecvauqoJ5UhPhbHk_QlJvs4aeKppm" // Template Token 
 #define BLYNK_TEMPLATE_ID "TMPL2-KafZKYg"  // Template ID
 #define BLYNK_TEMPLATE_NAME "Smart Sprout" // Template Name
 
@@ -10,7 +10,7 @@
 #include <Blynk/BlynkTimer.h>       // BlynkTimer
 
 // Wi-Fi credentials
-char ssid[] = "Karthik";
+char ssid[] = "Iphone";
 char pass[] = "MYESP8266";
 
 // Pin Definitions
